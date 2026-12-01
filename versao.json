@@ -1,15 +1,15 @@
 {
-  "versao": "2.0.1",
-  "app": "2.0.0",
-  "notas": "Desligar um plugin agora pergunta e reabre o R-CAD na hora, já sem ele.",
+  "versao": "2.1",
+  "app": "2.1.0",
+  "notas": "Abrir planta agora aceita DXF, PDF, imagem e escaneamento. Botão Exportar no editor, com DAE (SketchUp), GLB e STL. Miniaturas da biblioteca com forma de 3D.",
   "editor": {
-    "arquivo": "editor-2.0.1.zip",
-    "sha256": "5562d55fab04d7614d77012624087039ce7e15087f8cea2ea5e1b7759dc771ff",
-    "tamanho": 1598658
+    "arquivo": "editor-2.1.zip",
+    "sha256": "54caa4a28ae258d85d0990854cbed841c49aa6a2ffe03d98b34f612e845ca8d0",
+    "tamanho": 1609071
   },
   "instalador": {
-    "url": "https://raw.githubusercontent.com/gabrielfadino/r-cad-versoes/main/instaladores/R-CAD-2.0.1-instalar.exe",
-    "sha256": "1376c12776d0e7d0e8895c0710536bc45f3c18c72dcf59e3ac7fcd78caec126f",
-    "tamanho": 78040542
+    "url": "https://raw.githubusercontent.com/gabrielfadino/r-cad-versoes/main/instaladores/R-CAD-2.1.0-instalar.exe",
+    "sha256": "4dc55f0c36916bde7ca32e89dd6922ce0ea8d88787a908915936a1f256e17c42",
+    "tamanho": 78062027
   }
 }
