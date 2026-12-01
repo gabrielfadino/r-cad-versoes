@@ -1,15 +1,15 @@
 {
-  "versao": "2.0",
+  "versao": "2.0.1",
   "app": "2.0.0",
-  "notas": "Primeira versão do R-CAD como programa do Windows.",
+  "notas": "Desligar um plugin agora pergunta e reabre o R-CAD na hora, já sem ele.",
   "editor": {
-    "arquivo": "editor-2.0.zip",
-    "sha256": "30faa4b37dc8a105c29c99f3bec6821e7eb1dbbe57f02fd266d4b20eee0bde4f",
-    "tamanho": 1598450
+    "arquivo": "editor-2.0.1.zip",
+    "sha256": "5562d55fab04d7614d77012624087039ce7e15087f8cea2ea5e1b7759dc771ff",
+    "tamanho": 1598658
   },
   "instalador": {
-    "url": "https://raw.githubusercontent.com/gabrielfadino/r-cad-versoes/main/instaladores/R-CAD-2.0.0-instalar.exe",
-    "sha256": "8d4117b8c80edde39fb1a41d329baa97d2fbedf0b14bb38a78040a7accf243a2",
-    "tamanho": 78040203
+    "url": "https://raw.githubusercontent.com/gabrielfadino/r-cad-versoes/main/instaladores/R-CAD-2.0.1-instalar.exe",
+    "sha256": "1376c12776d0e7d0e8895c0710536bc45f3c18c72dcf59e3ac7fcd78caec126f",
+    "tamanho": 78040542
   }
 }
