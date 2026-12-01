@@ -1,15 +1,15 @@
 {
-  "versao": "2.2",
+  "versao": "2.3",
   "app": "2.1.0",
-  "notas": "No 3D, campo Detalhe (Alto, Médio, Baixo, Automático). Barra de andamento no render.",
+  "notas": "Render: botão Andar pelo projeto (W A S D e mouse; experimental). Barra do 3D legível.",
   "editor": {
-    "arquivo": "editor-2.2.zip",
-    "sha256": "4454e1e23a347f2ea29c33488d3f2772de822daf8b4e949829403b75b51d0e1e",
-    "tamanho": 1610258
+    "arquivo": "editor-2.3.zip",
+    "sha256": "040f32abb9609270b4a68bd2fcfc0965f651018c93bdffa3676ca69868b9c95b",
+    "tamanho": 1613216
   },
   "instalador": {
-    "url": "https://raw.githubusercontent.com/gabrielfadino/r-cad-versoes/main/instaladores/R-CAD-2.2.0-instalar.exe",
-    "sha256": "73db5228563c9f4992bd4ace6144d68b583e481512b823c82f58b014b5e96fa0",
-    "tamanho": 78065838
+    "url": "https://raw.githubusercontent.com/gabrielfadino/r-cad-versoes/main/instaladores/R-CAD-2.3.0-instalar.exe",
+    "sha256": "4addc22295bda2d5df87ae1774bd905ee387d6e6f677a4f0fa7096c07683822b",
+    "tamanho": 78063954
   }
 }
