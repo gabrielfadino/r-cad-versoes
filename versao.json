@@ -8,7 +8,7 @@
     "tamanho": 1598450
   },
   "instalador": {
-    "url": "https://github.com/gabrielfadino/r-cad-versoes/releases/download/v2.0.0/R-CAD-2.0.0-instalar.exe",
+    "url": "https://raw.githubusercontent.com/gabrielfadino/r-cad-versoes/main/instaladores/R-CAD-2.0.0-instalar.exe",
     "sha256": "8d4117b8c80edde39fb1a41d329baa97d2fbedf0b14bb38a78040a7accf243a2",
     "tamanho": 78040203
   }
