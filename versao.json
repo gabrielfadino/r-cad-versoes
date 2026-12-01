@@ -1,0 +1,15 @@
+{
+  "versao": "2.0",
+  "app": "2.0.0",
+  "notas": "Primeira versão do R-CAD como programa do Windows.",
+  "editor": {
+    "arquivo": "editor-2.0.zip",
+    "sha256": "30faa4b37dc8a105c29c99f3bec6821e7eb1dbbe57f02fd266d4b20eee0bde4f",
+    "tamanho": 1598450
+  },
+  "instalador": {
+    "url": "https://github.com/gabrielfadino/r-cad-versoes/releases/download/v2.0.0/R-CAD-2.0.0-instalar.exe",
+    "sha256": "8d4117b8c80edde39fb1a41d329baa97d2fbedf0b14bb38a78040a7accf243a2",
+    "tamanho": 78040203
+  }
+}
