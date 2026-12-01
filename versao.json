@@ -1,15 +1,15 @@
 {
-  "versao": "2.1",
+  "versao": "2.2",
   "app": "2.1.0",
-  "notas": "Abrir planta agora aceita DXF, PDF, imagem e escaneamento. Botão Exportar no editor, com DAE (SketchUp), GLB e STL. Miniaturas da biblioteca com forma de 3D.",
+  "notas": "No 3D, campo Detalhe (Alto, Médio, Baixo, Automático). Barra de andamento no render.",
   "editor": {
-    "arquivo": "editor-2.1.zip",
-    "sha256": "54caa4a28ae258d85d0990854cbed841c49aa6a2ffe03d98b34f612e845ca8d0",
-    "tamanho": 1609071
+    "arquivo": "editor-2.2.zip",
+    "sha256": "4454e1e23a347f2ea29c33488d3f2772de822daf8b4e949829403b75b51d0e1e",
+    "tamanho": 1610258
   },
   "instalador": {
-    "url": "https://raw.githubusercontent.com/gabrielfadino/r-cad-versoes/main/instaladores/R-CAD-2.1.0-instalar.exe",
-    "sha256": "4dc55f0c36916bde7ca32e89dd6922ce0ea8d88787a908915936a1f256e17c42",
-    "tamanho": 78062027
+    "url": "https://raw.githubusercontent.com/gabrielfadino/r-cad-versoes/main/instaladores/R-CAD-2.2.0-instalar.exe",
+    "sha256": "73db5228563c9f4992bd4ace6144d68b583e481512b823c82f58b014b5e96fa0",
+    "tamanho": 78065838
   }
 }
