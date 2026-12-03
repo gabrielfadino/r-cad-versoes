@@ -1,11 +1,11 @@
 {
-  "versao": "2.4",
+  "versao": "2.4.1",
   "app": "2.1.0",
-  "notas": "Ler rascunho em papel: fotografe a folha de visita e o Claude desenha a planta (Início › Rascunho em papel). Claude pelo sistema em Configurações.",
+  "notas": "Ler rascunho em papel: corrigido o erro tool_choice (o pedido agora funciona com o modelo do seu sistema).",
   "editor": {
-    "arquivo": "editor-2.4.zip",
-    "sha256": "b50d3523d53aafe95a259a4620daa06639c162273e97f6471c8f664ad384db28",
-    "tamanho": 1660463
+    "arquivo": "editor-2.4.1.zip",
+    "sha256": "1557b916a0b498c8db691755895019f6c6091f3562f5b6be56aac7eb1abf8b47",
+    "tamanho": 1660685
   },
   "instalador": {
     "url": "https://raw.githubusercontent.com/gabrielfadino/r-cad-versoes/main/instaladores/R-CAD-2.3.0-instalar.exe",
