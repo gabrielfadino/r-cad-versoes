@@ -1,11 +1,11 @@
 {
-  "versao": "2.4.1",
+  "versao": "2.5",
   "app": "2.1.0",
-  "notas": "Ler rascunho em papel: corrigido o erro tool_choice (o pedido agora funciona com o modelo do seu sistema).",
+  "notas": "Botão Cotar: um clique lança todas as cotas do pavimento (medidas dos cômodos, portas e janelas e os totais).",
   "editor": {
-    "arquivo": "editor-2.4.1.zip",
-    "sha256": "1557b916a0b498c8db691755895019f6c6091f3562f5b6be56aac7eb1abf8b47",
-    "tamanho": 1660685
+    "arquivo": "editor-2.5.zip",
+    "sha256": "415355205535135f76ad9435f04ded210cad2fb89574a99d168bd2d01a24ce91",
+    "tamanho": 1662555
   },
   "instalador": {
     "url": "https://raw.githubusercontent.com/gabrielfadino/r-cad-versoes/main/instaladores/R-CAD-2.3.0-instalar.exe",
