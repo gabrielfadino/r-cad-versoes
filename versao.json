@@ -1,11 +1,11 @@
 {
-  "versao": "2.5",
+  "versao": "2.6",
   "app": "2.1.0",
-  "notas": "Botão Cotar: um clique lança todas as cotas do pavimento (medidas dos cômodos, portas e janelas e os totais).",
+  "notas": "Vistas internas das paredes de cada ambiente (marcenaria), com móveis, pontos e cotas, também nas pranchas; alerta de conflito para móvel na frente de janela ou no caminho de porta.",
   "editor": {
-    "arquivo": "editor-2.5.zip",
-    "sha256": "415355205535135f76ad9435f04ded210cad2fb89574a99d168bd2d01a24ce91",
-    "tamanho": 1662555
+    "arquivo": "editor-2.6.zip",
+    "sha256": "7c75457466c104b2e60e8ac2b6ca777b907d0af1c9b5add405ae6506b6f44d90",
+    "tamanho": 1670162
   },
   "instalador": {
     "url": "https://raw.githubusercontent.com/gabrielfadino/r-cad-versoes/main/instaladores/R-CAD-2.3.0-instalar.exe",
