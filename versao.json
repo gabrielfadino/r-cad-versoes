@@ -1,11 +1,11 @@
 {
-  "versao": "2.6",
+  "versao": "2.6.1",
   "app": "2.1.0",
-  "notas": "Vistas internas das paredes de cada ambiente (marcenaria), com móveis, pontos e cotas, também nas pranchas; alerta de conflito para móvel na frente de janela ou no caminho de porta.",
+  "notas": "Cotar ajustado (duas cotas por cômodo, três linhas por fora, clicar de novo atualiza) e Esc que solta a ferramenta sem sair do 3D.",
   "editor": {
-    "arquivo": "editor-2.6.zip",
-    "sha256": "7c75457466c104b2e60e8ac2b6ca777b907d0af1c9b5add405ae6506b6f44d90",
-    "tamanho": 1670162
+    "arquivo": "editor-2.6.1.zip",
+    "sha256": "0d1c54a39a0f40f4013472f26752fc7ac4d02e34d3d3f0695097d424815ba5ac",
+    "tamanho": 1671417
   },
   "instalador": {
     "url": "https://raw.githubusercontent.com/gabrielfadino/r-cad-versoes/main/instaladores/R-CAD-2.3.0-instalar.exe",
