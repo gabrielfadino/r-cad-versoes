@@ -1,11 +1,11 @@
 {
-  "versao": "2.6.1",
+  "versao": "2.7",
   "app": "2.1.0",
-  "notas": "Cotar ajustado (duas cotas por cômodo, três linhas por fora, clicar de novo atualiza) e Esc que solta a ferramenta sem sair do 3D.",
+  "notas": "Desenhar direto no 3D (parede, cômodo, linha, porta, janela, objeto e as outras ferramentas sem voltar para a planta). Portas com batente e janelas com moldura, no 3D e na planta.",
   "editor": {
-    "arquivo": "editor-2.6.1.zip",
-    "sha256": "0d1c54a39a0f40f4013472f26752fc7ac4d02e34d3d3f0695097d424815ba5ac",
-    "tamanho": 1671417
+    "arquivo": "editor-2.7.zip",
+    "sha256": "3b23083138ff18afa4908dbafc0f6f94acd2b1d323822dfe9f10b9e06ebc748b",
+    "tamanho": 1674928
   },
   "instalador": {
     "url": "https://raw.githubusercontent.com/gabrielfadino/r-cad-versoes/main/instaladores/R-CAD-2.3.0-instalar.exe",
