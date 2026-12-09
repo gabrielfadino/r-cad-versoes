@@ -1,11 +1,11 @@
 {
-  "versao": "2.11",
+  "versao": "2.12",
   "app": "2.1.0",
-  "notas": "3D mais parecido com o SketchUp (1ª parte): eixos vermelho e verde, etiqueta de encaixe no cursor, setas prendem o eixo, caixa de medidas sempre à vista e letras de desenho no 3D.",
+  "notas": "Estrutura: parâmetros de cálculo ajustáveis (padrão do escritório e por projeto) e consulta às normas técnicas com busca; página Normas técnicas no menu.",
   "editor": {
-    "arquivo": "editor-2.11.zip",
-    "sha256": "552ec457337c887b2f849b277ae5fccb1bfbdd4ac01acc9fae195520272a91b4",
-    "tamanho": 2007735
+    "arquivo": "editor-2.12.zip",
+    "sha256": "13f395c9cf14f6937ef046883621643b2074dcc74258c158e394e601c6fc4969",
+    "tamanho": 2026724
   },
   "instalador": {
     "url": "https://raw.githubusercontent.com/gabrielfadino/r-cad-versoes/main/instaladores/R-CAD-2.3.0-instalar.exe",
