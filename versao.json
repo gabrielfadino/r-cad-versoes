@@ -1,11 +1,11 @@
 {
-  "versao": "2.7",
+  "versao": "2.8",
   "app": "2.1.0",
-  "notas": "Desenhar direto no 3D (parede, cômodo, linha, porta, janela, objeto e as outras ferramentas sem voltar para a planta). Portas com batente e janelas com moldura, no 3D e na planta.",
+  "notas": "Distâncias ao mover porta e janela, também no 3D (como cota fina). Porta e janela podem ser arrastadas no 3D. Rascunho em papel: tomadas, água e esgoto pela tabela PONTOS da folha de visita nova.",
   "editor": {
-    "arquivo": "editor-2.7.zip",
-    "sha256": "3b23083138ff18afa4908dbafc0f6f94acd2b1d323822dfe9f10b9e06ebc748b",
-    "tamanho": 1674928
+    "arquivo": "editor-2.8.zip",
+    "sha256": "185edbf45f90c7366987cddba9cc06a84c85563186934838e9a97337ad1436d1",
+    "tamanho": 1704483
   },
   "instalador": {
     "url": "https://raw.githubusercontent.com/gabrielfadino/r-cad-versoes/main/instaladores/R-CAD-2.3.0-instalar.exe",
