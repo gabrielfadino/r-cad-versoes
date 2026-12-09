@@ -1,11 +1,11 @@
 {
-  "versao": "2.8",
+  "versao": "2.8.1",
   "app": "2.1.0",
-  "notas": "Distâncias ao mover porta e janela, também no 3D (como cota fina). Porta e janela podem ser arrastadas no 3D. Rascunho em papel: tomadas, água e esgoto pela tabela PONTOS da folha de visita nova.",
+  "notas": "Manual da folha de visita (A4 frente e verso) para imprimir: em Configurações e no painel de leitura de rascunho.",
   "editor": {
-    "arquivo": "editor-2.8.zip",
-    "sha256": "185edbf45f90c7366987cddba9cc06a84c85563186934838e9a97337ad1436d1",
-    "tamanho": 1704483
+    "arquivo": "editor-2.8.1.zip",
+    "sha256": "617ece8904422b95c1f89574c1c276a84266d758684fd1a9d8ee71333855a57e",
+    "tamanho": 1914418
   },
   "instalador": {
     "url": "https://raw.githubusercontent.com/gabrielfadino/r-cad-versoes/main/instaladores/R-CAD-2.3.0-instalar.exe",
