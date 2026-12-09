@@ -1,11 +1,11 @@
 {
-  "versao": "2.8.1",
+  "versao": "2.9",
   "app": "2.1.0",
-  "notas": "Manual da folha de visita (A4 frente e verso) para imprimir: em Configurações e no painel de leitura de rascunho.",
+  "notas": "Plugin Estrutura (concreto armado): lançar pilares, vigas, lajes e fundação, cálculo com armadura, gráficos de esforços, planta de forma, quantitativos e memorial de cálculo em folhas A4 (ligue em Plugins).",
   "editor": {
-    "arquivo": "editor-2.8.1.zip",
-    "sha256": "617ece8904422b95c1f89574c1c276a84266d758684fd1a9d8ee71333855a57e",
-    "tamanho": 1914418
+    "arquivo": "editor-2.9.zip",
+    "sha256": "386b5a8075c894918f645299f06dd0d34001fdb01c6856d56d62a80736902f9b",
+    "tamanho": 1980076
   },
   "instalador": {
     "url": "https://raw.githubusercontent.com/gabrielfadino/r-cad-versoes/main/instaladores/R-CAD-2.3.0-instalar.exe",
