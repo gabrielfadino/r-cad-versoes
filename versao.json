@@ -1,11 +1,11 @@
 {
-  "versao": "2.9",
+  "versao": "2.10",
   "app": "2.1.0",
-  "notas": "Plugin Estrutura (concreto armado): lançar pilares, vigas, lajes e fundação, cálculo com armadura, gráficos de esforços, planta de forma, quantitativos e memorial de cálculo em folhas A4 (ligue em Plugins).",
+  "notas": "Detalhamento das armaduras no plugin Estrutura: desenhos de armação na escala, quadro de ferros, resumo do aço, lista de corte e dobra (PDF e planilha) e pranchas A3/A2/A1 com carimbo.",
   "editor": {
-    "arquivo": "editor-2.9.zip",
-    "sha256": "386b5a8075c894918f645299f06dd0d34001fdb01c6856d56d62a80736902f9b",
-    "tamanho": 1980076
+    "arquivo": "editor-2.10.zip",
+    "sha256": "a388c359eb709079f90170175b9de205db18569459465052a88751d7fc2812f7",
+    "tamanho": 2004934
   },
   "instalador": {
     "url": "https://raw.githubusercontent.com/gabrielfadino/r-cad-versoes/main/instaladores/R-CAD-2.3.0-instalar.exe",
