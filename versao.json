@@ -1,11 +1,11 @@
 {
-  "versao": "2.10",
+  "versao": "2.11",
   "app": "2.1.0",
-  "notas": "Detalhamento das armaduras no plugin Estrutura: desenhos de armação na escala, quadro de ferros, resumo do aço, lista de corte e dobra (PDF e planilha) e pranchas A3/A2/A1 com carimbo.",
+  "notas": "3D mais parecido com o SketchUp (1ª parte): eixos vermelho e verde, etiqueta de encaixe no cursor, setas prendem o eixo, caixa de medidas sempre à vista e letras de desenho no 3D.",
   "editor": {
-    "arquivo": "editor-2.10.zip",
-    "sha256": "a388c359eb709079f90170175b9de205db18569459465052a88751d7fc2812f7",
-    "tamanho": 2004934
+    "arquivo": "editor-2.11.zip",
+    "sha256": "552ec457337c887b2f849b277ae5fccb1bfbdd4ac01acc9fae195520272a91b4",
+    "tamanho": 2007735
   },
   "instalador": {
     "url": "https://raw.githubusercontent.com/gabrielfadino/r-cad-versoes/main/instaladores/R-CAD-2.3.0-instalar.exe",
