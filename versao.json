@@ -1,11 +1,11 @@
 {
-  "versao": "2.12",
+  "versao": "2.13",
   "app": "2.1.0",
-  "notas": "Estrutura: parâmetros de cálculo ajustáveis (padrão do escritório e por projeto) e consulta às normas técnicas com busca; página Normas técnicas no menu.",
+  "notas": "Móveis: o Plano de chapas usa as chapas e as sobras de MDF da fábrica (também as sobras em L), mostra quantas chapas comprar e baixa o plano em DXF para a CNC.",
   "editor": {
-    "arquivo": "editor-2.12.zip",
-    "sha256": "13f395c9cf14f6937ef046883621643b2074dcc74258c158e394e601c6fc4969",
-    "tamanho": 2026724
+    "arquivo": "editor-2.13.zip",
+    "sha256": "241791d53657bf249c42c7b91d6ad346694711816f46a2f11fc5caae24161768",
+    "tamanho": 2031388
   },
   "instalador": {
     "url": "https://raw.githubusercontent.com/gabrielfadino/r-cad-versoes/main/instaladores/R-CAD-2.3.0-instalar.exe",
