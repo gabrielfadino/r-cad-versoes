@@ -1,11 +1,11 @@
 {
-  "versao": "2.13",
+  "versao": "2.14",
   "app": "2.1.0",
-  "notas": "Móveis: o Plano de chapas usa as chapas e as sobras de MDF da fábrica (também as sobras em L), mostra quantas chapas comprar e baixa o plano em DXF para a CNC.",
+  "notas": "Estrutura: pórtico espacial e nós de ligação (engastada, articulada, semirrígida, liberações, base com engaste/rótula/mola, bordas de laje), aba Nós, bolinhas na planta e no 3D.",
   "editor": {
-    "arquivo": "editor-2.13.zip",
-    "sha256": "241791d53657bf249c42c7b91d6ad346694711816f46a2f11fc5caae24161768",
-    "tamanho": 2031388
+    "arquivo": "editor-2.14.zip",
+    "sha256": "dc419bb4603afd6f40f4a3db28c7ea76d6dffc50ad878b5e7eb91bdbd58ee035",
+    "tamanho": 2053595
   },
   "instalador": {
     "url": "https://raw.githubusercontent.com/gabrielfadino/r-cad-versoes/main/instaladores/R-CAD-2.3.0-instalar.exe",
