@@ -1,11 +1,11 @@
 {
-  "versao": "2.14",
+  "versao": "2.15",
   "app": "2.1.0",
-  "notas": "Estrutura: pórtico espacial e nós de ligação (engastada, articulada, semirrígida, liberações, base com engaste/rótula/mola, bordas de laje), aba Nós, bolinhas na planta e no 3D.",
+  "notas": "Importar plantas em DXF (as linhas viram paredes, portas e janelas) e em IFC (pavimentos, paredes, portas, janelas, lajes, pilares). Barra de ferramentas em grupos, com botões iguais.",
   "editor": {
-    "arquivo": "editor-2.14.zip",
-    "sha256": "dc419bb4603afd6f40f4a3db28c7ea76d6dffc50ad878b5e7eb91bdbd58ee035",
-    "tamanho": 2053595
+    "arquivo": "editor-2.15.zip",
+    "sha256": "9a4de0a6fde2408e711731d703281c0d80454555a2464c2229704f6dc9f6818a",
+    "tamanho": 2070696
   },
   "instalador": {
     "url": "https://raw.githubusercontent.com/gabrielfadino/r-cad-versoes/main/instaladores/R-CAD-2.3.0-instalar.exe",
