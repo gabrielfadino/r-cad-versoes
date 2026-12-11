@@ -1,11 +1,11 @@
 {
-  "versao": "2.15",
+  "versao": "2.16",
   "app": "2.1.0",
-  "notas": "Importar plantas em DXF (as linhas viram paredes, portas e janelas) e em IFC (pavimentos, paredes, portas, janelas, lajes, pilares). Barra de ferramentas em grupos, com botões iguais.",
+  "notas": "Viga desenhada como a parede: clique no começo e no fim, encaixe no pilar, na parede e na ponta de outra viga, medida digitada e alças nas pontas.",
   "editor": {
-    "arquivo": "editor-2.15.zip",
-    "sha256": "9a4de0a6fde2408e711731d703281c0d80454555a2464c2229704f6dc9f6818a",
-    "tamanho": 2070696
+    "arquivo": "editor-2.16.zip",
+    "sha256": "ed2761764bb55d076435497154b0a5f4ecba42398b0e7c525efb0d41942b7930",
+    "tamanho": 2072926
   },
   "instalador": {
     "url": "https://raw.githubusercontent.com/gabrielfadino/r-cad-versoes/main/instaladores/R-CAD-2.3.0-instalar.exe",
