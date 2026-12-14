@@ -1,11 +1,11 @@
 {
-  "versao": "2.17",
+  "versao": "2.17.1",
   "app": "2.1.0",
-  "notas": "Ler o projeto pronto do arquiteto (plugin Móveis): o Claude acha a planta e as vistas, lê as medidas e confere com o desenho do R-CAD; conferência lado a lado antes de lançar os módulos.",
+  "notas": "Ler o projeto do arquiteto (plugin Móveis): a leitura agora é feita parede por parede, porque a cozinha inteira não cabia numa resposta do Claude.",
   "editor": {
-    "arquivo": "editor-2.17.zip",
-    "sha256": "096e90e46e39d3ce799cb5c2ce8c1585ab1ec0f1877ccfe6f4ef9e7300b7fe47",
-    "tamanho": 2104715
+    "arquivo": "editor-2.17.1.zip",
+    "sha256": "5ee48209fef02ae8d15679304942c5abc56ea094a79261a784da032f301c2317",
+    "tamanho": 2107760
   },
   "instalador": {
     "url": "https://raw.githubusercontent.com/gabrielfadino/r-cad-versoes/main/instaladores/R-CAD-2.3.0-instalar.exe",
