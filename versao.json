@@ -1,11 +1,11 @@
 {
-  "versao": "2.17.1",
+  "versao": "2.17.2",
   "app": "2.1.0",
-  "notas": "Ler o projeto do arquiteto (plugin Móveis): a leitura agora é feita parede por parede, porque a cozinha inteira não cabia numa resposta do Claude.",
+  "notas": "Esc mais firme (lido direto do teclado). Tela menor arrumada: barra de cima numa linha, opções do 3D no botão Exibição, nomes dos grupos sem corte. Botão Importar com nome (DXF, IFC, PDF, imagem e modelos 3D).",
   "editor": {
-    "arquivo": "editor-2.17.1.zip",
-    "sha256": "5ee48209fef02ae8d15679304942c5abc56ea094a79261a784da032f301c2317",
-    "tamanho": 2107760
+    "arquivo": "editor-2.17.2.zip",
+    "sha256": "7200bab725aae7ffbbfa35a386ee242ec02c570203645af87f85a1df4c3730ce",
+    "tamanho": 2109400
   },
   "instalador": {
     "url": "https://raw.githubusercontent.com/gabrielfadino/r-cad-versoes/main/instaladores/R-CAD-2.3.0-instalar.exe",
