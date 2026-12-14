@@ -1,11 +1,11 @@
 {
-  "versao": "2.16",
+  "versao": "2.17",
   "app": "2.1.0",
-  "notas": "Viga desenhada como a parede: clique no começo e no fim, encaixe no pilar, na parede e na ponta de outra viga, medida digitada e alças nas pontas.",
+  "notas": "Ler o projeto pronto do arquiteto (plugin Móveis): o Claude acha a planta e as vistas, lê as medidas e confere com o desenho do R-CAD; conferência lado a lado antes de lançar os módulos.",
   "editor": {
-    "arquivo": "editor-2.16.zip",
-    "sha256": "ed2761764bb55d076435497154b0a5f4ecba42398b0e7c525efb0d41942b7930",
-    "tamanho": 2072926
+    "arquivo": "editor-2.17.zip",
+    "sha256": "096e90e46e39d3ce799cb5c2ce8c1585ab1ec0f1877ccfe6f4ef9e7300b7fe47",
+    "tamanho": 2104715
   },
   "instalador": {
     "url": "https://raw.githubusercontent.com/gabrielfadino/r-cad-versoes/main/instaladores/R-CAD-2.3.0-instalar.exe",
