@@ -1,11 +1,11 @@
 {
-  "versao": "2.18",
+  "versao": "2.19",
   "app": "2.1.0",
-  "notas": "Ler o projeto do arquiteto: cada parede lida duas vezes e conferência módulo por módulo (só os confirmados entram).",
+  "notas": "Conferir cada módulo do projeto do arquiteto em 3D; catálogo de MDF da Placas do Brasil, Eucatex e Greenplac; preços do último pedido ao fornecedor na tabela de custos.",
   "editor": {
-    "arquivo": "editor-2.18.zip",
-    "sha256": "61c1e0a6a1265ae5a39970ffc1e7cd949a2095a55aaaaee30df8b1057e712e0b",
-    "tamanho": 2115340
+    "arquivo": "editor-2.19.zip",
+    "sha256": "b5d582d30410e47085edd4056c390f7084f4274da25abea8a60868e1a5a4347d",
+    "tamanho": 2124206
   },
   "instalador": {
     "url": "https://raw.githubusercontent.com/gabrielfadino/r-cad-versoes/main/instaladores/R-CAD-2.3.0-instalar.exe",
