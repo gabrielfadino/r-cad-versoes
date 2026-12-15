@@ -1,11 +1,11 @@
 {
-  "versao": "2.19",
+  "versao": "2.20",
   "app": "2.1.0",
-  "notas": "Conferir cada módulo do projeto do arquiteto em 3D; catálogo de MDF da Placas do Brasil, Eucatex e Greenplac; preços do último pedido ao fornecedor na tabela de custos.",
+  "notas": "A medida digitada da parede e do cômodo agora é a de dentro (de face a face). Cota que manda: mude a medida de uma cota e o desenho acompanha. Diagnóstico do 3D nas Configurações.",
   "editor": {
-    "arquivo": "editor-2.19.zip",
-    "sha256": "b5d582d30410e47085edd4056c390f7084f4274da25abea8a60868e1a5a4347d",
-    "tamanho": 2124206
+    "arquivo": "editor-2.20.zip",
+    "sha256": "d676bce09f40fa53458cbc6bc579830b618118e94ef484463fe8fbeb4e2ab881",
+    "tamanho": 2127643
   },
   "instalador": {
     "url": "https://raw.githubusercontent.com/gabrielfadino/r-cad-versoes/main/instaladores/R-CAD-2.3.0-instalar.exe",
