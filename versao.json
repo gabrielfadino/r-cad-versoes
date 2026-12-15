@@ -1,11 +1,11 @@
 {
-  "versao": "2.17.2",
+  "versao": "2.18",
   "app": "2.1.0",
-  "notas": "Esc mais firme (lido direto do teclado). Tela menor arrumada: barra de cima numa linha, opções do 3D no botão Exibição, nomes dos grupos sem corte. Botão Importar com nome (DXF, IFC, PDF, imagem e modelos 3D).",
+  "notas": "Ler o projeto do arquiteto: cada parede lida duas vezes e conferência módulo por módulo (só os confirmados entram).",
   "editor": {
-    "arquivo": "editor-2.17.2.zip",
-    "sha256": "7200bab725aae7ffbbfa35a386ee242ec02c570203645af87f85a1df4c3730ce",
-    "tamanho": 2109400
+    "arquivo": "editor-2.18.zip",
+    "sha256": "61c1e0a6a1265ae5a39970ffc1e7cd949a2095a55aaaaee30df8b1057e712e0b",
+    "tamanho": 2115340
   },
   "instalador": {
     "url": "https://raw.githubusercontent.com/gabrielfadino/r-cad-versoes/main/instaladores/R-CAD-2.3.0-instalar.exe",
