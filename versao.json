@@ -1,11 +1,11 @@
 {
-  "versao": "2.20",
+  "versao": "2.20.1",
   "app": "2.1.0",
-  "notas": "A medida digitada da parede e do cômodo agora é a de dentro (de face a face). Cota que manda: mude a medida de uma cota e o desenho acompanha. Diagnóstico do 3D nas Configurações.",
+  "notas": "Cotar só com as medidas de dentro (sem a parede). A janela de seleção pega as cotas. Importar DXF de projeto real: unidade conferida pelo tamanho, sem a folha de impressão e sem móveis virando parede.",
   "editor": {
-    "arquivo": "editor-2.20.zip",
-    "sha256": "d676bce09f40fa53458cbc6bc579830b618118e94ef484463fe8fbeb4e2ab881",
-    "tamanho": 2127643
+    "arquivo": "editor-2.20.1.zip",
+    "sha256": "ab2f94fd85ba6124c8abbc93b9131765099680d7c92bab590f598dd3ddb54091",
+    "tamanho": 2128546
   },
   "instalador": {
     "url": "https://raw.githubusercontent.com/gabrielfadino/r-cad-versoes/main/instaladores/R-CAD-2.3.0-instalar.exe",
