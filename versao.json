@@ -1,11 +1,11 @@
 {
-  "versao": "2.21.1",
+  "versao": "2.22",
   "app": "2.1.0",
-  "notas": "Importar DXF: portas no lugar, abrindo para o lado certo; vidro de correr; escolher a porta clicando na projeção de abertura.",
+  "notas": "Tampo de pedra: 17 modelos de cuba (redondas, duplas, com escorredor), embutida ou de sobrepor, e pedras novas (granito, mármore, quartzo). Botão direito no 3D abre o menu de opções. Madeira dos móveis igual na oficina e no 3D.",
   "editor": {
-    "arquivo": "editor-2.21.1.zip",
-    "sha256": "0e31403ec43956059b773c51933ba91489509fe347f6696588bae2e1b9dd943d",
-    "tamanho": 2161283
+    "arquivo": "editor-2.22.zip",
+    "sha256": "39acab9747a190362cc26f2fda8935557d231450916be12c5bcd586dbcfeb794",
+    "tamanho": 2166719
   },
   "instalador": {
     "url": "https://raw.githubusercontent.com/gabrielfadino/r-cad-versoes/main/instaladores/R-CAD-2.3.0-instalar.exe",
