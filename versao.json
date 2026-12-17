@@ -1,11 +1,11 @@
 {
-  "versao": "2.20.1",
+  "versao": "2.21",
   "app": "2.1.0",
-  "notas": "Cotar só com as medidas de dentro (sem a parede). A janela de seleção pega as cotas. Importar DXF de projeto real: unidade conferida pelo tamanho, sem a folha de impressão e sem móveis virando parede.",
+  "notas": "Verificador de projeto: botão do escudo na barra de cima confere erros de desenho, normas e prefeitura, elétrica, hidráulica, estrutura e móveis; clique leva ao lugar, Corrigir resolve, relatório em A4.",
   "editor": {
-    "arquivo": "editor-2.20.1.zip",
-    "sha256": "ab2f94fd85ba6124c8abbc93b9131765099680d7c92bab590f598dd3ddb54091",
-    "tamanho": 2128546
+    "arquivo": "editor-2.21.zip",
+    "sha256": "133bc8e389c7006faf9eb0bacb578c0f4430d973d4224bb2ab64f84f5e869daa",
+    "tamanho": 2158354
   },
   "instalador": {
     "url": "https://raw.githubusercontent.com/gabrielfadino/r-cad-versoes/main/instaladores/R-CAD-2.3.0-instalar.exe",
