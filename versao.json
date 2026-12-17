@@ -1,11 +1,11 @@
 {
-  "versao": "2.23",
+  "versao": "2.24",
   "app": "2.1.0",
-  "notas": "Todo módulo abre na oficina, e a oficina ocupa a tela inteira com os botões no alto. O preço de cada chapa no orçamento vem da tabela de chapas, mesmo com o nome escrito de outro jeito. A pedra pode ficar fora do orçamento. Cada projeto escolhe as máquinas e serviços que usa (esquadrejadeira, central de corte). Correção do erro 'Não consegui montar o painel' ao apertar Enter.",
+  "notas": "Gaveta interna com altura e posição escolhidas na oficina. Escolha da dobradiça (com ou sem amortecedor, ou fecho de toque), da corrediça (telescópica, com amortecedor ou oculta) e do comprimento da corrediça.",
   "editor": {
-    "arquivo": "editor-2.23.zip",
-    "sha256": "bdd5a3f28abb75c80437227aec13a56ec512ead4530147b5d7d9352c2fa4a546",
-    "tamanho": 2170657
+    "arquivo": "editor-2.24.zip",
+    "sha256": "b18bdee68ececed0b9526aefd47cb87283f104eba38eb1a7fd00133c2c138733",
+    "tamanho": 2172800
   },
   "instalador": {
     "url": "https://raw.githubusercontent.com/gabrielfadino/r-cad-versoes/main/instaladores/R-CAD-2.3.0-instalar.exe",
