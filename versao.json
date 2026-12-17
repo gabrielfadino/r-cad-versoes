@@ -1,11 +1,11 @@
 {
-  "versao": "2.21",
+  "versao": "2.21.1",
   "app": "2.1.0",
-  "notas": "Verificador de projeto: botão do escudo na barra de cima confere erros de desenho, normas e prefeitura, elétrica, hidráulica, estrutura e móveis; clique leva ao lugar, Corrigir resolve, relatório em A4.",
+  "notas": "Importar DXF: portas no lugar, abrindo para o lado certo; vidro de correr; escolher a porta clicando na projeção de abertura.",
   "editor": {
-    "arquivo": "editor-2.21.zip",
-    "sha256": "133bc8e389c7006faf9eb0bacb578c0f4430d973d4224bb2ab64f84f5e869daa",
-    "tamanho": 2158354
+    "arquivo": "editor-2.21.1.zip",
+    "sha256": "0e31403ec43956059b773c51933ba91489509fe347f6696588bae2e1b9dd943d",
+    "tamanho": 2161283
   },
   "instalador": {
     "url": "https://raw.githubusercontent.com/gabrielfadino/r-cad-versoes/main/instaladores/R-CAD-2.3.0-instalar.exe",
