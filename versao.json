@@ -1,11 +1,11 @@
 {
-  "versao": "2.22",
+  "versao": "2.23",
   "app": "2.1.0",
-  "notas": "Tampo de pedra: 17 modelos de cuba (redondas, duplas, com escorredor), embutida ou de sobrepor, e pedras novas (granito, mármore, quartzo). Botão direito no 3D abre o menu de opções. Madeira dos móveis igual na oficina e no 3D.",
+  "notas": "Todo módulo abre na oficina, e a oficina ocupa a tela inteira com os botões no alto. O preço de cada chapa no orçamento vem da tabela de chapas, mesmo com o nome escrito de outro jeito. A pedra pode ficar fora do orçamento. Cada projeto escolhe as máquinas e serviços que usa (esquadrejadeira, central de corte). Correção do erro 'Não consegui montar o painel' ao apertar Enter.",
   "editor": {
-    "arquivo": "editor-2.22.zip",
-    "sha256": "39acab9747a190362cc26f2fda8935557d231450916be12c5bcd586dbcfeb794",
-    "tamanho": 2166719
+    "arquivo": "editor-2.23.zip",
+    "sha256": "bdd5a3f28abb75c80437227aec13a56ec512ead4530147b5d7d9352c2fa4a546",
+    "tamanho": 2170657
   },
   "instalador": {
     "url": "https://raw.githubusercontent.com/gabrielfadino/r-cad-versoes/main/instaladores/R-CAD-2.3.0-instalar.exe",
