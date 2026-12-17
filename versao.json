@@ -1,11 +1,11 @@
 {
-  "versao": "2.24",
+  "versao": "2.25",
   "app": "2.1.0",
-  "notas": "Gaveta interna com altura e posição escolhidas na oficina. Escolha da dobradiça (com ou sem amortecedor, ou fecho de toque), da corrediça (telescópica, com amortecedor ou oculta) e do comprimento da corrediça.",
+  "notas": "Oficina em milímetros; gaveta interna com altura e medida do chão (ou arrastada no 3D); ferragens da tabela da empresa ligadas ao estoque.",
   "editor": {
-    "arquivo": "editor-2.24.zip",
-    "sha256": "b18bdee68ececed0b9526aefd47cb87283f104eba38eb1a7fd00133c2c138733",
-    "tamanho": 2172800
+    "arquivo": "editor-2.25.zip",
+    "sha256": "3840754b44cb27069b3f400266d4ababe2856ac52e4016ee082af90d40bffcf9",
+    "tamanho": 2180577
   },
   "instalador": {
     "url": "https://raw.githubusercontent.com/gabrielfadino/r-cad-versoes/main/instaladores/R-CAD-2.3.0-instalar.exe",
