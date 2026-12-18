@@ -1,11 +1,11 @@
 {
-  "versao": "2.25",
+  "versao": "2.26",
   "app": "2.1.0",
-  "notas": "Oficina em milímetros; gaveta interna com altura e medida do chão (ou arrastada no 3D); ferragens da tabela da empresa ligadas ao estoque.",
+  "notas": "Gaveta interna com puxador (cava, puxador ou toque) e no alto da divisão sem prateleira em cima; botão Cotas: medidas de tudo no 3D da oficina e do chapa por chapa.",
   "editor": {
-    "arquivo": "editor-2.25.zip",
-    "sha256": "3840754b44cb27069b3f400266d4ababe2856ac52e4016ee082af90d40bffcf9",
-    "tamanho": 2180577
+    "arquivo": "editor-2.26.zip",
+    "sha256": "a82586a56137bcd1fcfd606ebb7f162a20d3c2a245f45b921067394db4436e4f",
+    "tamanho": 2184513
   },
   "instalador": {
     "url": "https://raw.githubusercontent.com/gabrielfadino/r-cad-versoes/main/instaladores/R-CAD-2.3.0-instalar.exe",
