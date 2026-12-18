@@ -1,11 +1,11 @@
 {
-  "versao": "2.27",
+  "versao": "2.28",
   "app": "2.1.0",
-  "notas": "Calço da gaveta interna, dobradiças e corrediças no 3D, furação das chapas (relatório, plano de chapas e DXF) e portas e gavetas abertas na planta.",
+  "notas": "Corte na oficina (plano em tiras com a ordem dos cortes, veio, fita e folha de cada peça), ferragens no 3D com forma de verdade e preços dos fornecedores.",
   "editor": {
-    "arquivo": "editor-2.27.zip",
-    "sha256": "f360530c14bd91642cbba6fe66363b85004f2b1f349cd79b65405fb08fdf4441",
-    "tamanho": 2191271
+    "arquivo": "editor-2.28.zip",
+    "sha256": "78f87e27a92c3d7de1662212e53508e7986e251efebe357816e57499640330aa",
+    "tamanho": 2204245
   },
   "instalador": {
     "url": "https://raw.githubusercontent.com/gabrielfadino/r-cad-versoes/main/instaladores/R-CAD-2.3.0-instalar.exe",
