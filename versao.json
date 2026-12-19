@@ -1,11 +1,11 @@
 {
-  "versao": "2.28.1",
+  "versao": "2.29",
   "app": "2.1.0",
-  "notas": "Dobradiça da porta aberta do lado certo nos dois lados e corrediça telescópica mais real no 3D.",
+  "notas": "Catálogo de tintas Suvinil com balde de tinta (pintar por face), modelos realistas na biblioteca (árvores, arbustos, móveis e decoração), novos objetos de jardim e decoração, texturas refeitas e vidro mais claro.",
   "editor": {
-    "arquivo": "editor-2.28.1.zip",
-    "sha256": "bb079bcec1c428e677c98e41630485bd3875acd522002c3d27afd57f4e6c0f1c",
-    "tamanho": 2204963
+    "arquivo": "editor-2.29.zip",
+    "sha256": "8044b97bbb35ef77a29cafc248159ad9a24e35a09bdd41dd435a86ef5aac7dfd",
+    "tamanho": 19903473
   },
   "instalador": {
     "url": "https://raw.githubusercontent.com/gabrielfadino/r-cad-versoes/main/instaladores/R-CAD-2.3.0-instalar.exe",
